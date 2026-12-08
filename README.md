@@ -68,4 +68,8 @@ Il manque une limite de tentatives de connexion, la vérification des adresses e
 
 ## Crédits
 
-Projet d'origine : BOLT Sports Shop, Tech Barrack Solutions. Interface : Foundation 5 (ZURB, MIT) et jQuery (MIT).
+Projet d'origine : BOLT Sports Shop, [nayanseth/ecommerce](https://github.com/nayanseth/ecommerce). Interface : Foundation 5 (ZURB, MIT) et jQuery (MIT).
+
+## Licence
+
+Les modifications apportées dans ce dépôt sont sous licence MIT. Le code d'origine a été publié sans fichier de licence : il reste la propriété de son auteur. Voir `LICENSE`.
